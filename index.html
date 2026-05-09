@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Mathurin Phutthapratueang</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --burgundy: #800020;
+            --gold: #D4AF37;
+            --dark-grey: #333;
+            --light-cream: #fdfaf6;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-cream);
+            color: var(--dark-grey);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--burgundy);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -40px auto 40px;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--burgundy);
+            border-left: 4px solid var(--gold);
+            padding-left: 15px;
+            font-family: 'Playfair Display', serif;
+            margin-top: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--burgundy);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        th { background-color: #f9f9f9; color: var(--burgundy); }
+
+        .contact-box {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 3px solid var(--burgundy);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MATHURIN P.</h1>
+    <p>Student ID: 6757100029 | Age: 23</p>
+</header>
+
+<div class="container">
+    
+    <section>
+        <h2>ประวัติส่วนตัว (Profile)</h2>
+        <div class="grid">
+            <div>
+                <p><strong>ชื่อ:</strong> น.ส.มธุริน พุทธประเทือง</p>
+                <p><strong>เพศ:</strong> หญิง</p>
+                <p><strong>เกิด:</strong> 23/03/2546</p>
+            </div>
+            <div>
+                <p><strong>สัญชาติ:</strong> ไทย | <strong>ศาสนา:</strong> พุทธ</p>
+                <p><strong>ที่อยู่:</strong> 505 ถนนสุขุมวิทยาวไปสุดสายตา เขต รอแค่เพียงเธอนั้นจะโยกย้ายมา กทม</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>การศึกษา (Education)</h2>
+        <table>
+            <tr>
+                <th>ระดับการศึกษา</th>
+                <th>สถานศึกษา</th>
+                <th>เกรดเฉลี่ย</th>
+            </tr>
+            <tr>
+                <td>มหาวิทยาลัย</td>
+                <td>เดอบัวร์ เลอซอง</td>
+                <td>3.75</td>
+            </tr>
+            <tr>
+                <td>มัธยมปลาย</td>
+                <td>นานาชาติสิริวัฒนวิทยา</td>
+                <td>3.85</td>
+            </tr>
+            <tr>
+                <td>มัธยมต้น</td>
+                <td>นานาชาติสิริวัฒนวิทยา</td>
+                <td>3.95</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>ทักษะและภาษา (Skills & Languages)</h2>
+        <p><strong>Languages:</strong> ไทย, อังกฤษ, จีน</p>
+        <div>
+            <span class="tag">Microsoft Word</span>
+            <span class="tag">Microsoft Copilot</span>
+            <span class="tag">Microsoft PowerPoint</span>
+            <span class="tag">Time Management</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>เป้าหมายในอนาคต (Future Goals)</h2>
+        <ul>
+            <li>บรรจุเป็นครูและดูแลตัวเองให้สวยมั่นใจ (ทำจมูกและหน้าอก)</li>
+            <li>ศึกษาต่อในระดับปริญญาโท</li>
+            <li>เปิดคาเฟ่เก๋ๆ แกรมๆ</li>
+            <li>ไปทะเลทุกครั้งที่ว่าง และนอนตื่นสายไปดูหนัง</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>งานอดิเรก (Hobbies)</h2>
+        <p>🎬 ดูหนัง | 🎵 ฟังเพลง | 📖 อ่านหนังสือ | 🍳 ทำอาหาร | 🌱 ปลูกต้นไม้</p>
+    </section>
+
+    <section class="contact-box">
+        <h2>ช่องทางการติดต่อ (Contact)</h2>
+        <p>📞 <strong>Tel:</strong> 055-433,2086</p>
+        <p>✉️ <strong>Email:</strong> scarlett@sc.gmail.com</p>
+    </section>
+
+</div>
+
+<div class="footer">
+    © 2026 Mathurin Phutthapratueang. All Rights Reserved.
+</div>
+
+</body>
+</html>
